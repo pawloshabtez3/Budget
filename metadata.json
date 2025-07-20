@@ -1,0 +1,5 @@
+{
+  "name": "AI Student Budget Tracker",
+  "description": "A modern web application to help students track their income and expenses, featuring AI-powered budgeting advice from Gemini.",
+  "requestFramePermissions": []
+}
